@@ -1,20 +1,57 @@
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FWufferman%2FWufferman&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Profile+Views&edge_flat=false)](https://hits.seeyoufarm.com)
+[![Hits](https://seeyoufarm.com)](https://seeyoufarm.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:contact@jeffstampe.dk)
+[![Website](https://shields.io)](https://jeffstampe.dk)
+[![Wiki](https://shields.io)](https://jeffit.dk)
+[![GitHub](https://shields.io)](https://github.com)
 
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/jeff-b-stampe-63560a218/)
+# Hi there 👋 I'm Jeff B. Stampe
 
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:mail@jeffstampe.dk)
-[![Website Badge](https://img.shields.io/badge/-Website-c14438?style=flat&logo=Google-Chrome&logoColor=white&link=https://jeffstampe.dk)](https://jeffstampe.dk)
-[![Github](https://img.shields.io/github/followers/Wufferman?label=Follow&style=social)](https://github.com/Wufferman)
+I'm a **Software Architect** based in Aarhus, Denmark, working at **Oscilla A/S** on software for hearing diagnostics, including clinical audiometry applications, healthcare system integrations, and medical device traceability infrastructure.
 
-- 🤔 I’m currently reading [IT-Architecture](https://www.eaaa.dk/videregaende-uddannelser/professionsbacheloruddannelse/it-arkitektur/).
-- 📫 How to reach me: mail@jeffstampe.dk
+With over seven years of experience in IT and logistics—including developing custom IT systems as a Subject Matter Expert for the Danish Defence—I focus on bridging complex technical architectures with practical, user-centered workflows.
 
-### 🖥 Skills
+---
 
-- See <a href="https://www.linkedin.com/in/jeff-b-stampe-63560a218/">LinkedIn</a> for skills
+### 🔭 What I'm Working On
+
+* **Product Development & Architecture:** End-to-end software architecture for hearing diagnostics products, covering embedded device firmware as well as PC and web applications.
+* **Clinical & Healthcare Integrations:** Connecting audiometry software to existing clinic patient management systems using standards such as **GDT**, **XML**, and **Noah**.
+* **Production Traceability:** Developing Device History Record (DHR) systems to track hardware units across manufacturing.
+* **Automated Build & Release Pipelines:** Engineering CI/CD pipelines with automated testing, validation, and monitoring.
+* **Interactive Diagnostic & Compliance Tools:** Building utilities for audiology and regulatory workflows, including pure-tone audiogram calculators (PTA & WHO hearing grades), GDT file validators, and IEC 62304 software safety class helpers.
+
+---
+
+### 🎓 Background, Leadership & Certifications
+
+* **Education:** Bachelor's Degree in **IT-Architecture** from [Erhvervsakademi Aarhus](https://eaaa.dk) (2022–2026).
+* **Leadership:** Former **Head of IT Group** for *Aarhus Symposium* (2023–2024), overseeing cloud architecture improvements, internal workflow automation, and documentation systems.
+* **Certifications:**
+  * *SAS:* Data Literacy Essentials, Data Literacy in Practice, SAS Visual Analytics 1 for SAS Viya: Basics
+  * *Microsoft:* Microsoft Certified Professional (MCP), Networking Fundamentals, Windows Fundamentals
+
+---
+
+### 🖥️ Core Competencies & Standards
+
+* **Architecture & Engineering:** System & Enterprise Architecture, Embedded-to-Cloud Ecosystems, Agile Development, CI/CD Automation, Technical Documentation
+* **Medical & Clinical Standards:** Medical Device Software (**IEC 62304**), Risk & Requirements Traceability, Clinical Data Exchange (**GDT**, **XML**, **Noah**)
+* **Full Profile:** Detailed work history and recommendations are available on [LinkedIn](https://linkedin.com).
+
+---
+
 ### ⚙️ Tech Stack
 
-![Bootstrap](https://img.shields.io/badge/-C%23-05122A?style=flat-square&logo=C#&color=353535) ![Bootstrap](https://img.shields.io/badge/-Visual%20Studio-05122A?style=flat-square&logo=Visual-Studio&color=353535) ![Bootstrap](https://img.shields.io/badge/-.net-05122A?style=flat-square&logo=.net&color=353535) ![Bootstrap](https://img.shields.io/badge/-Docker-05122A?style=flat-square&logo=Docker&color=353535) ![Bootstrap](https://img.shields.io/badge/-MongoDB-05122A?style=flat-square&logo=MongoDB&color=353535) ![Bootstrap](https://img.shields.io/badge/-MySQL-05122A?style=flat-square&logo=MySQL&color=353535) ![Bootstrap](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat-square&logo=PostgreSQL&color=353535) ![Bootstrap](https://img.shields.io/badge/-Javascript-05122A?style=flat-square&logo=Javascript&color=353535) ![Bootstrap](https://img.shields.io/badge/-Microsoft%20Azure-05122A?style=flat-square&logo=Microsoft-Azure&color=353535) ![Bootstrap](https://img.shields.io/badge/-Lua-05122A?style=flat-square&logo=Lua&color=353535) ![Bootstrap](https://img.shields.io/badge/-HTML5-05122A?style=flat-square&logo=HTML5&color=353535) ![Bootstrap](https://img.shields.io/badge/-PHP-05122A?style=flat-square&logo=PHP&color=353535)
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Wufferman&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=radical&hide_border=false&order=2&custom_title=Language%20Distribution" height="150" alt="languages graph"  />
-</div>
+![C#](https://shields.io) ![Visual Studio](https://shields.io) ![.NET](https://shields.io) ![Docker](https://shields.io) ![Microsoft Azure](https://shields.io) ![PostgreSQL](https://shields.io) ![MySQL](https://shields.io) ![MongoDB](https://shields.io) ![JavaScript](https://shields.io) ![HTML5](https://shields.io) ![PHP](https://shields.io) ![Lua](https://shields.io)
+
+![Language Distribution](https://vercel.app)
+
+---
+
+### 📫 Get in Touch
+
+* **Portfolio & Tools:** [jeffstampe.dk](https://jeffstampe.dk)
+* **IT Knowledge Base / Wiki:** [jeffit.dk](https://jeffit.dk)
+* **Email:** [contact@jeffstampe.dk](mailto:contact@jeffstampe.dk)
+* **LinkedIn:** [Jeff B. Stampe](https://linkedin.com)
