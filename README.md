@@ -1,10 +1,3 @@
-[![Hits](https://seeyoufarm.com)](https://seeyoufarm.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:contact@jeffstampe.dk)
-[![Website](https://shields.io)](https://jeffstampe.dk)
-[![Wiki](https://shields.io)](https://jeffit.dk)
-[![GitHub](https://shields.io)](https://github.com)
-
 # Hi there 👋 I'm Jeff B. Stampe
 
 I'm a **Software Architect** based in Aarhus, Denmark, working at **Oscilla A/S** on software for hearing diagnostics, including clinical audiometry applications, healthcare system integrations, and medical device traceability infrastructure.
