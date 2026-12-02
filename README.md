@@ -36,12 +36,6 @@ With over seven years of experience in IT and logistics—including developing c
 
 ---
 
-### ⚙️ Tech Stack
-
-`C#` `Visual Studio` `.NET` `Docker` `Microsoft Azure` `PostgreSQL` `MySQL` `MongoDB` `JavaScript` `HTML5` `PHP` `Lua`
-
----
-
 ### 📫 Get in Touch
 
 * **Portfolio & Tools:** [jeffstampe.dk](https://jeffstampe.dk)
